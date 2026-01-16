@@ -1,0 +1,60 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Center content */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #9ab9d9;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+#day-title {
+  margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 40%;
+  max-width: 400px;
+  background-color: white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Borders */
+table, th, td {
+  border: 1px solid #333;
+}
+
+/* Header */
+thead {
+  background-color: #4f46e5;
+  color: white;
+  font-style: oblique;
+}
+
+th {
+  padding: 12px;
+  font-size: 16px;
+}
+
+/* Table data */
+td {
+  padding: 8px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
